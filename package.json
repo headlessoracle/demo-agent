@@ -1,0 +1,33 @@
+{
+  "name": "@headlessoracle/demo-agent",
+  "version": "0.1.0",
+  "description": "Demo agent showing env-state attestation as a fail-closed primitive for autonomous financial agents",
+  "type": "module",
+  "bin": {
+    "demo-agent": "./src/demo.mjs"
+  },
+  "scripts": {
+    "start": "node src/demo.mjs",
+    "demo": "node src/demo.mjs",
+    "demo:verbose": "node src/demo.mjs --verbose"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@noble/ed25519": "^2.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/headlessoracle/demo-agent.git"
+  },
+  "keywords": [
+    "headless-oracle",
+    "verifiable-intent",
+    "environment-state",
+    "ed25519",
+    "agent",
+    "fail-closed"
+  ]
+}

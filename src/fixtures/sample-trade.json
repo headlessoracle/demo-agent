@@ -1,0 +1,7 @@
+{
+  "action": "BUY",
+  "quantity": 100,
+  "symbol": "SPY",
+  "mic": "XNYS",
+  "estimated_value_usd": 50000
+}
